@@ -1,0 +1,7 @@
+__pycache__/
+.ipynb_checkpoints/
+.env
+isy503_group4/
+*.tar.gz
+label_audit.csv
+fresh_reviews.csv

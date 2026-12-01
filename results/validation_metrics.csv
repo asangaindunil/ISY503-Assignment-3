@@ -1,0 +1,4 @@
+model,accuracy,precision,recall,f1
+baseline,0.8407,0.8435,0.8378,0.8407
+tfidf_dense,0.8508,0.8514,0.8514,0.8514
+bilstm,0.7661,0.7423,0.8176,0.7781

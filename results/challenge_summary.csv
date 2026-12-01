@@ -1,0 +1,4 @@
+model,sum,count,mean
+baseline,10,14,0.714286
+bilstm,10,14,0.714286
+tfidf_dense,10,14,0.714286

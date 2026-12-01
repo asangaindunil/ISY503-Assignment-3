@@ -1,0 +1,49 @@
+category,review,expected,model,prediction,score,correct,warning
+clear,This charger works perfectly and I love it.,1.0,baseline,Positive review,0.727058,True,Prediction may still be wrong.
+clear,This charger works perfectly and I love it.,1.0,tfidf_dense,Positive review,0.991925,True,Prediction may still be wrong.
+clear,This charger works perfectly and I love it.,1.0,bilstm,Positive review,0.728982,True,Prediction may still be wrong.
+clear,The headphones broke immediately. Waste of money.,0.0,baseline,Negative review,0.333712,True,Prediction may still be wrong.
+clear,The headphones broke immediately. Waste of money.,0.0,tfidf_dense,Negative review,0.104419,True,Prediction may still be wrong.
+clear,The headphones broke immediately. Waste of money.,0.0,bilstm,Negative review,0.188542,True,Prediction may still be wrong.
+clear,Excellent sound and reliable battery life.,1.0,baseline,Positive review,0.747876,True,Prediction may still be wrong.
+clear,Excellent sound and reliable battery life.,1.0,tfidf_dense,Positive review,0.968625,True,Prediction may still be wrong.
+clear,Excellent sound and reliable battery life.,1.0,bilstm,Positive review,0.684402,True,Prediction may still be wrong.
+clear,Awful screen and useless controls.,0.0,baseline,Positive review,0.570806,False,Borderline score: consider human review.
+clear,Awful screen and useless controls.,0.0,tfidf_dense,Positive review,0.651238,False,Prediction may still be wrong.
+clear,Awful screen and useless controls.,0.0,bilstm,Negative review,0.479117,True,Borderline score: consider human review.
+negation,I would not recommend this device.,0.0,baseline,Negative review,0.316683,True,Prediction may still be wrong.
+negation,I would not recommend this device.,0.0,tfidf_dense,Negative review,0.183062,True,Prediction may still be wrong.
+negation,I would not recommend this device.,0.0,bilstm,Negative review,0.305949,True,Prediction may still be wrong.
+negation,The speakers are not bad at all.,1.0,baseline,Negative review,0.41034,False,Borderline score: consider human review.
+negation,The speakers are not bad at all.,1.0,tfidf_dense,Negative review,0.178491,False,Prediction may still be wrong.
+negation,The speakers are not bad at all.,1.0,bilstm,Negative review,0.396524,False,Borderline score: consider human review.
+negation,I am not happy with this purchase.,0.0,baseline,Positive review,0.615383,False,Borderline score: consider human review.
+negation,I am not happy with this purchase.,0.0,tfidf_dense,Positive review,0.840021,False,Prediction may still be wrong.
+negation,I am not happy with this purchase.,0.0,bilstm,Positive review,0.548745,False,Borderline score: consider human review.
+negation,I have no complaints about this camera.,1.0,baseline,Positive review,0.600243,True,Borderline score: consider human review.
+negation,I have no complaints about this camera.,1.0,tfidf_dense,Positive review,0.777073,True,Prediction may still be wrong.
+negation,I have no complaints about this camera.,1.0,bilstm,Positive review,0.513379,True,Borderline score: consider human review.
+spelling,Absolutly luv this headset.,1.0,baseline,Positive review,0.590493,True,Borderline score: consider human review.
+spelling,Absolutly luv this headset.,1.0,tfidf_dense,Positive review,0.87598,True,Prediction may still be wrong.
+spelling,Absolutly luv this headset.,1.0,bilstm,Positive review,0.539811,True,Borderline score: consider human review.
+spelling,"Terribel quality, never buying again.",0.0,baseline,Positive review,0.555669,False,Borderline score: consider human review.
+spelling,"Terribel quality, never buying again.",0.0,tfidf_dense,Positive review,0.5698,False,Borderline score: consider human review.
+spelling,"Terribel quality, never buying again.",0.0,bilstm,Positive review,0.54228,False,Borderline score: consider human review.
+sarcasm,"Great, another charger that died after one day.",0.0,baseline,Negative review,0.420604,True,Borderline score: consider human review.
+sarcasm,"Great, another charger that died after one day.",0.0,tfidf_dense,Negative review,0.159621,True,Prediction may still be wrong.
+sarcasm,"Great, another charger that died after one day.",0.0,bilstm,Negative review,0.245567,True,Prediction may still be wrong.
+sarcasm,"Wonderful, it stopped working before I could u...",0.0,baseline,Negative review,0.446153,True,Borderline score: consider human review.
+sarcasm,"Wonderful, it stopped working before I could u...",0.0,tfidf_dense,Negative review,0.308814,True,Prediction may still be wrong.
+sarcasm,"Wonderful, it stopped working before I could u...",0.0,bilstm,Negative review,0.453869,True,Borderline score: consider human review.
+context,I expected poor sound but it is fantastic.,1.0,baseline,Positive review,0.595227,True,Borderline score: consider human review.
+context,I expected poor sound but it is fantastic.,1.0,tfidf_dense,Positive review,0.797072,True,Prediction may still be wrong.
+context,I expected poor sound but it is fantastic.,1.0,bilstm,Negative review,0.409235,False,Borderline score: consider human review.
+context,It looked promising but failed every time.,0.0,baseline,Negative review,0.422231,True,Borderline score: consider human review.
+context,It looked promising but failed every time.,0.0,tfidf_dense,Negative review,0.127249,True,Prediction may still be wrong.
+context,It looked promising but failed every time.,0.0,bilstm,Negative review,0.382525,True,Borderline score: consider human review.
+mixed,Great sound but the battery life is terrible.,,baseline,Positive review,0.554578,,Borderline score: consider human review.
+mixed,Great sound but the battery life is terrible.,,tfidf_dense,Positive review,0.503683,,Borderline score: consider human review.
+mixed,Great sound but the battery life is terrible.,,bilstm,Negative review,0.454195,,Borderline score: consider human review.
+mixed,"The camera is decent, but shipping was slow.",,baseline,Positive review,0.503048,,Borderline score: consider human review.
+mixed,"The camera is decent, but shipping was slow.",,tfidf_dense,Positive review,0.625974,,Borderline score: consider human review.
+mixed,"The camera is decent, but shipping was slow.",,bilstm,Positive review,0.535874,,Borderline score: consider human review.
